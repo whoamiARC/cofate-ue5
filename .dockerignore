@@ -1,0 +1,15 @@
+**
+!requirements.txt
+!backend/
+!backend/*.py
+!deploy/
+!deploy/worker.Dockerfile
+!frontend/
+!frontend/public/
+!frontend/public/assets/
+!frontend/public/assets/dormitory-navigation.json
+!frontend/public/assets/v6/
+!frontend/public/assets/v6/registry.json
+!frontend/public/assets/v6/*.nav.json
+!frontend/public/assets/v6/plans/
+!frontend/public/assets/v6/plans/*.nav.json

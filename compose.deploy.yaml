@@ -1,0 +1,66 @@
+name: cofate-simulation
+
+x-backend: &backend
+  image: cofate-simulation-backend:local
+  build:
+    context: .
+    dockerfile: deploy/production.Dockerfile
+    target: backend
+
+services:
+  migrate:
+    <<: *backend
+    command: ["python", "-m", "alembic", "upgrade", "head"]
+    environment:
+      MIGRATION_DATABASE_URL: ${MIGRATION_DATABASE_URL:?Set the migration database URL}
+
+  api:
+    <<: *backend
+    restart: unless-stopped
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+    environment:
+      DATABASE_URL: ${DATABASE_URL:?Set the API database URL}
+      WORKER_DATABASE_URL: ${WORKER_DATABASE_URL:?Set the model gateway database URL}
+      SUPABASE_URL: ${SUPABASE_URL:?Set the production Supabase URL}
+      SUPABASE_AUTH_INTERNAL_URL: ${SUPABASE_AUTH_INTERNAL_URL:-}
+      SUPABASE_SERVICE_ROLE_KEY: ${SUPABASE_SERVICE_ROLE_KEY:?Set the production Supabase server key}
+      COFATE_VAULT_KEY: ${COFATE_VAULT_KEY:?Set the encryption key}
+      DEEPSEEK_API_KEY: ${DEEPSEEK_API_KEY:-}
+      DEEPSEEK_MODEL: ${DEEPSEEK_MODEL:-deepseek-flash}
+      COFATE_RENDER_MODE: preview
+    healthcheck:
+      test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://127.0.0.1:8010/health', timeout=3).close()"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+
+  worker:
+    <<: *backend
+    restart: unless-stopped
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+    command: ["python", "-m", "backend.worker"]
+    environment:
+      WORKER_DATABASE_URL: ${WORKER_DATABASE_URL:?Set the worker database URL}
+      COFATE_VAULT_KEY: ${COFATE_VAULT_KEY:?Set the encryption key}
+      DEEPSEEK_API_KEY: ${DEEPSEEK_API_KEY:-}
+      DEEPSEEK_MODEL: ${DEEPSEEK_MODEL:-deepseek-flash}
+
+  web:
+    build:
+      context: .
+      dockerfile: deploy/production.Dockerfile
+      target: web
+      args:
+        VITE_SUPABASE_URL: ${SUPABASE_URL:?Set the production Supabase URL}
+        VITE_SUPABASE_PUBLISHABLE_KEY: ${VITE_SUPABASE_PUBLISHABLE_KEY:?Set the browser Supabase key}
+        VITE_INVITE_ONLY: ${VITE_INVITE_ONLY:-0}
+    restart: unless-stopped
+    depends_on:
+      api:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:${COFATE_HTTP_PORT:-8080}:8080"

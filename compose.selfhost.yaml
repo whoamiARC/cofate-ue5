@@ -1,0 +1,69 @@
+services:
+  database:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: cofate
+      POSTGRES_PASSWORD: ${COFATE_DB_ADMIN_PASSWORD:?Set the PostgreSQL admin password}
+      COFATE_DB_API_PASSWORD: ${COFATE_DB_API_PASSWORD:?Set the API database password}
+      COFATE_DB_WORKER_PASSWORD: ${COFATE_DB_WORKER_PASSWORD:?Set the worker database password}
+      COFATE_DB_AUTH_PASSWORD: ${COFATE_DB_AUTH_PASSWORD:?Set the auth database password}
+    volumes:
+      - business-db:/var/lib/postgresql/data
+      - ./deploy/init-selfhost-db.sh:/docker-entrypoint-initdb.d/01-cofate.sh:ro
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "postgres", "-d", "cofate"]
+      interval: 5s
+      retries: 18
+
+  auth:
+    image: public.ecr.aws/supabase/gotrue:v2.199.0
+    restart: unless-stopped
+    depends_on:
+      database:
+        condition: service_healthy
+    environment:
+      GOTRUE_API_HOST: 0.0.0.0
+      GOTRUE_API_PORT: 9999
+      GOTRUE_DB_DRIVER: postgres
+      GOTRUE_DB_DATABASE_URL: postgres://cofate_auth:${COFATE_DB_AUTH_PASSWORD:?Set the auth database password}@database/cofate_auth
+      DB_NAMESPACE: auth
+      API_EXTERNAL_URL: ${SUPABASE_URL:?Set the site URL}/auth/v1
+      GOTRUE_SITE_URL: ${SUPABASE_URL:?Set the site URL}
+      GOTRUE_URI_ALLOW_LIST: ${VITE_FALLBACK_SITE_URL:-}
+      GOTRUE_JWT_ISSUER: ${SUPABASE_URL:?Set the site URL}/auth/v1
+      GOTRUE_JWT_AUD: authenticated
+      GOTRUE_JWT_DEFAULT_GROUP_NAME: authenticated
+      GOTRUE_JWT_ADMIN_ROLES: service_role
+      GOTRUE_JWT_SECRET: ${COFATE_AUTH_JWT_SECRET:?Generate the auth signing configuration}
+      GOTRUE_JWT_KEYS: ${COFATE_AUTH_JWT_KEYS:?Generate the auth signing configuration}
+      GOTRUE_DISABLE_SIGNUP: "true"
+      GOTRUE_EXTERNAL_EMAIL_ENABLED: "true"
+      GOTRUE_MAILER_AUTOCONFIRM: "false"
+      GOTRUE_MAILER_URLPATHS_INVITE: /auth/v1/verify
+      GOTRUE_MAILER_URLPATHS_RECOVERY: /auth/v1/verify
+      GOTRUE_PASSWORD_MIN_LENGTH: 12
+
+  migrate:
+    depends_on:
+      database:
+        condition: service_healthy
+
+  api:
+    environment:
+      SUPABASE_AUTH_INTERNAL_URL: http://auth:9999
+
+  web:
+    build:
+      args:
+        VITE_INVITE_ONLY: "1"
+        VITE_SUPABASE_SAME_ORIGIN: "1"
+        VITE_FALLBACK_SITE_URL: ${VITE_FALLBACK_SITE_URL:-}
+    depends_on:
+      auth:
+        condition: service_started
+    volumes:
+      - ./deploy/auth.nginx.conf:/etc/nginx/cofate/auth.conf:ro
+
+volumes:
+  business-db:

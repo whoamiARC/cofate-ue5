@@ -1,0 +1,184 @@
+{
+  "student-organizer": {
+    "appearance": 0,
+    "outfit": "hoodie",
+    "cloth": "#bd6e45",
+    "pants": "#2e4253",
+    "accent": "#f2c88f"
+  },
+  "student-scholar": {
+    "appearance": 4,
+    "outfit": "cardigan",
+    "cloth": "#356c73",
+    "pants": "#534657",
+    "accent": "#e7d8b8"
+  },
+  "student-comedian": {
+    "appearance": 2,
+    "outfit": "field",
+    "cloth": "#8f6640",
+    "pants": "#424941",
+    "accent": "#e4ae74"
+  },
+  "student-steward": {
+    "appearance": 5,
+    "outfit": "blazer",
+    "cloth": "#5b4267",
+    "pants": "#292f48",
+    "accent": "#e2c0ce"
+  },
+  "lecturer": {
+    "appearance": 3,
+    "outfit": "blazer",
+    "cloth": "#324553",
+    "pants": "#55504c",
+    "accent": "#c6c4a9"
+  },
+  "librarian": {
+    "appearance": 7,
+    "outfit": "cardigan",
+    "cloth": "#9a594c",
+    "pants": "#65505e",
+    "accent": "#f1cfaa"
+  },
+  "founder": {
+    "appearance": 3,
+    "outfit": "blazer",
+    "cloth": "#384263",
+    "pants": "#282e3c",
+    "accent": "#e6d6ab"
+  },
+  "engineering-lead": {
+    "appearance": 5,
+    "outfit": "field",
+    "cloth": "#557054",
+    "pants": "#383e4b",
+    "accent": "#d1bc8f"
+  },
+  "product-manager": {
+    "appearance": 4,
+    "outfit": "cardigan",
+    "cloth": "#ac6749",
+    "pants": "#887064",
+    "accent": "#f6d8a1"
+  },
+  "software-developer": {
+    "appearance": 1,
+    "outfit": "hoodie",
+    "cloth": "#52678c",
+    "pants": "#3e394d",
+    "accent": "#b8dbd5"
+  },
+  "sales-representative": {
+    "appearance": 7,
+    "outfit": "blazer",
+    "cloth": "#42726b",
+    "pants": "#2c4c53",
+    "accent": "#e4c5a9"
+  },
+  "accountant": {
+    "appearance": 0,
+    "outfit": "cardigan",
+    "cloth": "#8c4a63",
+    "pants": "#565653",
+    "accent": "#e4d8c4"
+  },
+  "city-planner": {
+    "appearance": 5,
+    "outfit": "blazer",
+    "cloth": "#786666",
+    "pants": "#415262",
+    "accent": "#d5b8a5"
+  },
+  "transit-worker": {
+    "appearance": 2,
+    "outfit": "field",
+    "cloth": "#c08a3e",
+    "pants": "#3e4850",
+    "accent": "#eadd9b"
+  },
+  "shop-owner": {
+    "appearance": 4,
+    "outfit": "apron",
+    "cloth": "#925c47",
+    "pants": "#304754",
+    "accent": "#dfc589"
+  },
+  "community-worker": {
+    "appearance": 6,
+    "outfit": "hoodie",
+    "cloth": "#638b78",
+    "pants": "#394b53",
+    "accent": "#f2d7c1"
+  },
+  "landscape-worker": {
+    "appearance": 1,
+    "outfit": "apron",
+    "cloth": "#727746",
+    "pants": "#423f38",
+    "accent": "#d5bd80"
+  },
+  "urban-analyst": {
+    "appearance": 3,
+    "outfit": "cardigan",
+    "cloth": "#464a77",
+    "pants": "#413943",
+    "accent": "#d4c3db"
+  },
+  "caregiver": {
+    "appearance": 7,
+    "outfit": "cardigan",
+    "cloth": "#8c6d47",
+    "pants": "#604e4d",
+    "accent": "#e6d8b9"
+  },
+  "remote-worker": {
+    "appearance": 0,
+    "outfit": "hoodie",
+    "cloth": "#637f84",
+    "pants": "#3b4b60",
+    "accent": "#abddd0"
+  },
+  "retired-teacher": {
+    "appearance": 5,
+    "outfit": "blazer",
+    "cloth": "#863d52",
+    "pants": "#47383b",
+    "accent": "#d7b99e"
+  },
+  "apprentice": {
+    "appearance": 2,
+    "outfit": "field",
+    "cloth": "#916c44",
+    "pants": "#443a49",
+    "accent": "#ccaf86"
+  },
+  "family-cook": {
+    "appearance": 6,
+    "outfit": "apron",
+    "cloth": "#8b584b",
+    "pants": "#3f5d54",
+    "accent": "#e8ce9a"
+  },
+  "freelancer": {
+    "appearance": 1,
+    "outfit": "cardigan",
+    "cloth": "#6d526a",
+    "pants": "#40535f",
+    "accent": "#ddc4a9"
+  },
+  "archivist": {
+    "appearance": 5,
+    "outfit": "scholar",
+    "cloth": "#42756a",
+    "pants": "#384d46",
+    "accent": "#f0dbaf"
+  },
+  "courier": {
+    "appearance": 2,
+    "outfit": "rider",
+    "cloth": "#724e40",
+    "pants": "#3f4143",
+    "accent": "#d8a875"
+  }
+}

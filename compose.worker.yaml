@@ -1,0 +1,12 @@
+services:
+  worker:
+    build:
+      context: .
+      dockerfile: deploy/worker.Dockerfile
+    restart: unless-stopped
+    environment:
+      WORKER_DATABASE_URL: ${WORKER_DATABASE_URL:?Set the worker database URL}
+      DEEPSEEK_API_KEY: ${DEEPSEEK_API_KEY:-}
+      COFATE_VAULT_KEY: ${COFATE_VAULT_KEY:?Set the encryption key used by the API}
+      COFATE_LOCAL_MODEL_ORIGINS: ${COFATE_LOCAL_MODEL_ORIGINS:-}
+      DEEPSEEK_MODEL: ${DEEPSEEK_MODEL:-deepseek-flash}

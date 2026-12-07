@@ -1,0 +1,157 @@
+.app-dialog {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  width: min(41rem, calc(100% - 2rem));
+  max-width: none;
+  max-height: min(49rem, 88dvh);
+  overflow: hidden;
+  padding: 0;
+  border: 1px solid var(--app-border);
+  border-radius: 18px;
+  background: var(--app-panel);
+  color: var(--app-ink);
+  box-shadow: 0 24px 100px #10171340;
+}
+.app-dialog[open] {
+  display: flex;
+  flex-direction: column;
+}
+.app-dialog-wide {
+  width: min(54rem, calc(100% - 2rem));
+}
+.app-dialog-compact {
+  width: min(29rem, calc(100% - 2rem));
+}
+.app-dialog::backdrop {
+  background: #10171378;
+  backdrop-filter: blur(4px);
+}
+body:has(.app-dialog[open]) {
+  overflow: hidden;
+}
+.app-dialog-header,
+.app-dialog-actions {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 1.1rem clamp(1rem, 3vw, 1.6rem);
+}
+.app-dialog-header {
+  justify-content: space-between;
+  border-bottom: 1px solid var(--app-border);
+}
+.app-dialog-header h2 {
+  margin: 0;
+  font-size: clamp(1.12rem, 2.8vw, 1.4rem);
+  font-weight: 650;
+}
+.app-dialog-header p {
+  margin: 0.22rem 0 0;
+  font-size: 0.85rem;
+  color: var(--app-muted);
+}
+.app-dialog button {
+  color: var(--app-accent);
+  background: var(--app-panel);
+  border: 1px solid var(--app-border);
+  border-radius: 9px;
+}
+.app-dialog button:hover:not(:disabled) {
+  background: var(--app-soft);
+}
+.app-dialog .app-dialog-close {
+  flex: none;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  width: 2.25rem;
+  height: 2.25rem;
+  color: var(--app-muted);
+  border-color: transparent;
+  background: var(--app-soft);
+}
+.app-dialog-body {
+  min-height: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  padding: 1.1rem clamp(1rem, 3vw, 1.6rem);
+}
+.app-dialog-body > :first-child {
+  margin-top: 0;
+}
+.app-dialog-body > :last-child {
+  margin-bottom: 0;
+}
+.app-dialog-body label {
+  margin: 0;
+  font-size: 0.91rem;
+}
+.app-dialog .app-dialog-form {
+  display: grid;
+  gap: 0.9rem;
+  width: 100%;
+  max-width: none;
+}
+.app-dialog-actions {
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  border-top: 1px solid var(--app-border);
+  background: var(--app-panel);
+}
+.app-dialog-actions .primary {
+  width: auto;
+  margin: 0;
+  color: var(--app-panel);
+  background: var(--app-accent);
+  border-color: var(--app-accent);
+}
+.app-dialog-actions .primary:hover:not(:disabled) {
+  opacity: 0.87;
+  background: var(--app-accent);
+}
+.app-dialog-actions .danger {
+  background: #9c363b;
+  color: #fff;
+  border-color: #9c363b;
+}
+.app-dialog-actions .danger:hover:not(:disabled) {
+  background: #81272c;
+}
+.app-dialog-body [role="alert"] {
+  color: var(--app-error);
+}
+@media (max-width: 600px) {
+  .app-dialog {
+    width: calc(100% - max(0.65rem, env(safe-area-inset-left)) - max(0.65rem, env(safe-area-inset-right)));
+    max-height: calc(100dvh - max(0.65rem, env(safe-area-inset-top)) - max(0.65rem, env(safe-area-inset-bottom)));
+    border-radius: 14px;
+  }
+  .app-dialog-header,
+  .app-dialog-actions {
+    gap: 0.45rem;
+    padding: 0.65rem 0.85rem;
+  }
+  .app-dialog-header > div {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+  .app-dialog-body {
+    padding: 0.85rem;
+  }
+  .app-dialog-actions > button {
+    min-height: 44px;
+  }
+  .app-dialog .app-dialog-close {
+    width: 44px;
+    height: 44px;
+  }
+  .app-dialog-body input:not([type="checkbox"], [type="radio"], [type="range"]),
+  .app-dialog-body textarea,
+  .app-dialog-body select {
+    font-size: 1rem;
+    min-width: 0;
+  }
+}

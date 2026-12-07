@@ -1,0 +1,1244 @@
+{
+  "version": 1,
+  "unit": "metre",
+  "scenes": [
+    {
+      "id": "empty-valley",
+      "name": "开拓谷地 · 空白建设地图",
+      "category": "city",
+      "model": "",
+      "size": [
+        240,
+        180
+      ],
+      "description": "一片尚无建筑的谷地。居民协商选址和用途，分工建造住宅、工坊、仓库与议事厅。",
+      "thumbnail": "/assets/v6/plans/empty-valley.svg",
+      "plan": "/assets/v6/plans/empty-valley.svg",
+      "navigation": "",
+      "license": "COFATE 原创三维场景",
+      "approximate": true,
+      "capacity": 16,
+      "defaultResidents": 4,
+      "web": true
+    },
+    {
+      "id": "haicheng",
+      "name": "海城 · 开放城市",
+      "category": "city",
+      "model": "/assets/v6/city/haicheng.glb",
+      "size": [
+        600,
+        460
+      ],
+      "description": "一座由 20 个街区组成的沿河城市。老城市集、住宅院落、市民广场、商务街和滨河公园由人行道和斑马线连通。",
+      "thumbnail": "/assets/v6/city/haicheng.png",
+      "plan": "/assets/v6/city/haicheng-map.png",
+      "navigation": "/assets/v6/city/haicheng.nav.json",
+      "license": "COFATE 原创三维场景",
+      "approximate": true,
+      "capacity": 16,
+      "defaultResidents": 12,
+      "web": true
+    },
+    {
+      "id": "compact-loft-dorm",
+      "name": "大学四人宿舍 · 上床下桌",
+      "category": "campus",
+      "model": "/assets/v6/plans/compact-loft-dorm.glb",
+      "size": [
+        3.8,
+        5.6
+      ],
+      "description": "四组上床下桌沿两侧墙布置，中央直通门与窗。",
+      "thumbnail": "/assets/v6/plans/compact-loft-dorm.png",
+      "plan": "/assets/v6/plans/compact-loft-dorm-plan.png",
+      "navigation": "/assets/v6/plans/compact-loft-dorm.nav.json",
+      "license": "COFATE 原创 + Poly Haven CC0",
+      "approximate": true,
+      "capacity": 4
+    },
+    {
+      "id": "twin-dorm",
+      "name": "大学双人宿舍 · 平床",
+      "category": "campus",
+      "model": "/assets/v6/plans/twin-dorm.glb",
+      "size": [
+        3.7,
+        4.8
+      ],
+      "description": "两张单人床靠墙，进门有收纳，窗边有两张写字桌。",
+      "thumbnail": "/assets/v6/plans/twin-dorm.png",
+      "plan": "/assets/v6/plans/twin-dorm-plan.png",
+      "navigation": "/assets/v6/plans/twin-dorm.nav.json",
+      "license": "COFATE 原创 + Poly Haven CC0",
+      "approximate": true,
+      "capacity": 2
+    },
+    {
+      "id": "university-dormitory",
+      "name": "大学四人宿舍 · 平床",
+      "category": "campus",
+      "model": "/assets/dormitory.glb",
+      "size": [
+        10,
+        8
+      ],
+      "description": "独立单人床与书桌沿墙布置，保留旧世界使用的宽敞宿舍。",
+      "thumbnail": "/assets/v6/university-dormitory.png",
+      "plan": "/assets/v6/university-dormitory-plan.png",
+      "navigation": "/assets/v6/university-dormitory.nav.json",
+      "license": "COFATE 原创 + Poly Haven CC0",
+      "approximate": true,
+      "capacity": 27
+    },
+    {
+      "id": "lecture-room",
+      "name": "研讨教室",
+      "category": "campus",
+      "model": "/assets/v6/plans/lecture-room.glb",
+      "size": [
+        9.2,
+        11.8
+      ],
+      "description": "讲台正对三排课桌，中央和两侧留有通道。",
+      "thumbnail": "/assets/v6/plans/lecture-room.png",
+      "plan": "/assets/v6/plans/lecture-room-plan.png",
+      "navigation": "/assets/v6/plans/lecture-room.nav.json",
+      "legacyNavigation": "/assets/v6/lecture-room.nav.json",
+      "license": "COFATE 原创 + Poly Haven CC0",
+      "approximate": true,
+      "capacity": 49
+    },
+    {
+      "id": "library",
+      "name": "校园图书室",
+      "category": "campus",
+      "model": "/assets/v6/plans/library.glb",
+      "size": [
+        13.5,
+        11
+      ],
+      "description": "中央阅览桌与窗边读席分开，书架形成几条独立通道。",
+      "thumbnail": "/assets/v6/plans/library.png",
+      "plan": "/assets/v6/plans/library-plan.png",
+      "navigation": "/assets/v6/plans/library.nav.json",
+      "legacyNavigation": "/assets/v6/library.nav.json",
+      "license": "COFATE 原创 + Poly Haven CC0",
+      "approximate": true,
+      "capacity": 80
+    },
+    {
+      "id": "design-studio",
+      "name": "设计工作室",
+      "category": "campus",
+      "model": "/assets/v6/plans/design-studio.glb",
+      "size": [
+        10,
+        8
+      ],
+      "description": "窗边安排画架，中部是工作台，材料和工具集中存放。",
+      "thumbnail": "/assets/v6/plans/design-studio.png",
+      "plan": "/assets/v6/plans/design-studio-plan.png",
+      "navigation": "/assets/v6/plans/design-studio.nav.json",
+      "legacyNavigation": "/assets/v6/design-studio.nav.json",
+      "license": "COFATE 原创 + Poly Haven CC0",
+      "approximate": true,
+      "capacity": 42
+    },
+    {
+      "id": "science-lab",
+      "name": "科学实验室",
+      "category": "campus",
+      "model": "/assets/v6/plans/science-lab.glb",
+      "size": [
+        10.5,
+        7.6
+      ],
+      "description": "实验台分岛布置，水槽和柜体靠墙，台间留有操作通道。",
+      "thumbnail": "/assets/v6/plans/science-lab.png",
+      "plan": "/assets/v6/plans/science-lab-plan.png",
+      "navigation": "/assets/v6/plans/science-lab.nav.json",
+      "legacyNavigation": "/assets/v6/science-lab.nav.json",
+      "license": "COFATE 原创 + Poly Haven CC0",
+      "approximate": true,
+      "capacity": 23
+    },
+    {
+      "id": "student-cafe",
+      "name": "学生咖啡厅",
+      "category": "campus",
+      "model": "/assets/v6/plans/student-cafe.glb",
+      "size": [
+        9.3,
+        7.4
+      ],
+      "description": "点单台靠入口，散座沿窗，后侧有卡座。",
+      "thumbnail": "/assets/v6/plans/student-cafe.png",
+      "plan": "/assets/v6/plans/student-cafe-plan.png",
+      "navigation": "/assets/v6/plans/student-cafe.nav.json",
+      "legacyNavigation": "/assets/v6/student-cafe.nav.json",
+      "license": "COFATE 原创 + Poly Haven CC0",
+      "approximate": true,
+      "capacity": 20
+    },
+    {
+      "id": "open-office",
+      "name": "开放办公区",
+      "category": "office",
+      "model": "/assets/v6/plans/open-office.glb",
+      "size": [
+        19,
+        13
+      ],
+      "description": "工位聚成几个工作区，玻璃会议室与休息区设在外围。",
+      "thumbnail": "/assets/v6/plans/open-office.png",
+      "plan": "/assets/v6/plans/open-office-plan.png",
+      "navigation": "/assets/v6/plans/open-office.nav.json",
+      "legacyNavigation": "/assets/v6/open-office.nav.json",
+      "license": "COFATE 原创 + Poly Haven CC0",
+      "approximate": true,
+      "capacity": 80
+    },
+    {
+      "id": "meeting-room",
+      "name": "项目会议室",
+      "category": "office",
+      "model": "/assets/v6/plans/meeting-room.glb",
+      "size": [
+        8,
+        6.8
+      ],
+      "description": "会议桌居中，屏幕在短边，进门侧留出环绕桌面的通道。",
+      "thumbnail": "/assets/v6/plans/meeting-room.png",
+      "plan": "/assets/v6/plans/meeting-room-plan.png",
+      "navigation": "/assets/v6/plans/meeting-room.nav.json",
+      "legacyNavigation": "/assets/v6/meeting-room.nav.json",
+      "license": "COFATE 原创 + Poly Haven CC0",
+      "approximate": true,
+      "capacity": 9
+    },
+    {
+      "id": "engineering-lab",
+      "name": "研发工作间",
+      "category": "office",
+      "model": "/assets/v6/plans/engineering-lab.glb",
+      "size": [
+        13,
+        8.4
+      ],
+      "description": "维护工位靠墙，实验与试装工作台位于中间。",
+      "thumbnail": "/assets/v6/plans/engineering-lab.png",
+      "plan": "/assets/v6/plans/engineering-lab-plan.png",
+      "navigation": "/assets/v6/plans/engineering-lab.nav.json",
+      "legacyNavigation": "/assets/v6/engineering-lab.nav.json",
+      "license": "COFATE 原创 + Poly Haven CC0",
+      "approximate": true,
+      "capacity": 61
+    },
+    {
+      "id": "sales-office",
+      "name": "销售接待区",
+      "category": "office",
+      "model": "/assets/v6/plans/sales-office.glb",
+      "size": [
+        12.5,
+        8.2
+      ],
+      "description": "入口是接待与等候区，洽谈和工位各占一侧。",
+      "thumbnail": "/assets/v6/plans/sales-office.png",
+      "plan": "/assets/v6/plans/sales-office-plan.png",
+      "navigation": "/assets/v6/plans/sales-office.nav.json",
+      "legacyNavigation": "/assets/v6/sales-office.nav.json",
+      "license": "COFATE 原创 + Poly Haven CC0",
+      "approximate": true,
+      "capacity": 42
+    },
+    {
+      "id": "finance-office",
+      "name": "财务办公室",
+      "category": "office",
+      "model": "/assets/v6/plans/finance-office.glb",
+      "size": [
+        9.3,
+        7.2
+      ],
+      "description": "文件柜沿侧墙，工作席面向采光窗，留单独的核对桌。",
+      "thumbnail": "/assets/v6/plans/finance-office.png",
+      "plan": "/assets/v6/plans/finance-office-plan.png",
+      "navigation": "/assets/v6/plans/finance-office.nav.json",
+      "legacyNavigation": "/assets/v6/finance-office.nav.json",
+      "license": "COFATE 原创 + Poly Haven CC0",
+      "approximate": true,
+      "capacity": 30
+    },
+    {
+      "id": "production-studio",
+      "name": "内容制作室",
+      "category": "office",
+      "model": "/assets/v6/plans/production-studio.glb",
+      "size": [
+        12.4,
+        9
+      ],
+      "description": "摄影设备面向布景，后侧隔出监看和编辑工位。",
+      "thumbnail": "/assets/v6/plans/production-studio.png",
+      "plan": "/assets/v6/plans/production-studio-plan.png",
+      "navigation": "/assets/v6/plans/production-studio.nav.json",
+      "legacyNavigation": "/assets/v6/production-studio.nav.json",
+      "license": "COFATE 原创 + Poly Haven CC0",
+      "approximate": true,
+      "capacity": 72
+    },
+    {
+      "id": "civic-square",
+      "name": "市民广场",
+      "category": "city",
+      "model": "/assets/v6/plans/civic-square.glb",
+      "size": [
+        25,
+        20
+      ],
+      "description": "市政建筑面对开放广场，喷泉和周边长椅组织步行路线。",
+      "thumbnail": "/assets/v6/plans/civic-square.png",
+      "plan": "/assets/v6/plans/civic-square-plan.png",
+      "navigation": "/assets/v6/plans/civic-square.nav.json",
+      "legacyNavigation": "/assets/v6/civic-square.nav.json",
+      "license": "COFATE 原创空间",
+      "approximate": true,
+      "capacity": 80
+    },
+    {
+      "id": "market-street",
+      "name": "街区市集",
+      "category": "city",
+      "model": "/assets/v6/plans/market-street.glb",
+      "size": [
+        22,
+        13
+      ],
+      "description": "沿街店招朝向步行街，两侧摊位错开，中央给买卖和通行。",
+      "thumbnail": "/assets/v6/plans/market-street.png",
+      "plan": "/assets/v6/plans/market-street-plan.png",
+      "navigation": "/assets/v6/plans/market-street.nav.json",
+      "legacyNavigation": "/assets/v6/market-street.nav.json",
+      "license": "COFATE 原创空间",
+      "approximate": true,
+      "capacity": 80
+    },
+    {
+      "id": "transit-stop",
+      "name": "公交站台",
+      "category": "city",
+      "model": "/assets/v6/plans/transit-stop.glb",
+      "size": [
+        21,
+        10.6
+      ],
+      "description": "车行带、候车平台和人行道分开，站牌与候车亭沿路缘排布。",
+      "thumbnail": "/assets/v6/plans/transit-stop.png",
+      "plan": "/assets/v6/plans/transit-stop-plan.png",
+      "navigation": "/assets/v6/plans/transit-stop.nav.json",
+      "legacyNavigation": "/assets/v6/transit-stop.nav.json",
+      "license": "COFATE 原创空间",
+      "approximate": true,
+      "capacity": 80
+    },
+    {
+      "id": "housing-block",
+      "name": "社区街角",
+      "category": "city",
+      "model": "/assets/v6/plans/housing-block.glb",
+      "size": [
+        22,
+        16
+      ],
+      "description": "两栋住宅围合社区院落。单元门与人行道相接，临街一侧设停车带，休息座位靠近绿地。",
+      "thumbnail": "/assets/v6/plans/housing-block.png",
+      "plan": "/assets/v6/plans/housing-block-plan.png",
+      "navigation": "/assets/v6/plans/housing-block.nav.json",
+      "legacyNavigation": "/assets/v6/housing-block.nav.json",
+      "license": "COFATE 原创空间",
+      "approximate": true,
+      "capacity": 80
+    },
+    {
+      "id": "industrial-park",
+      "name": "产业园街区",
+      "category": "city",
+      "model": "/assets/v6/plans/industrial-park.glb",
+      "size": [
+        24,
+        16
+      ],
+      "description": "两座车间之间是开阔的装卸场，遮棚和休息位设在边缘。",
+      "thumbnail": "/assets/v6/plans/industrial-park.png",
+      "plan": "/assets/v6/plans/industrial-park-plan.png",
+      "navigation": "/assets/v6/plans/industrial-park.nav.json",
+      "legacyNavigation": "/assets/v6/industrial-park.nav.json",
+      "license": "COFATE 原创 + Poly Haven CC0",
+      "approximate": true,
+      "capacity": 80
+    },
+    {
+      "id": "urban-garden",
+      "name": "社区公园",
+      "category": "city",
+      "model": "/assets/v6/plans/urban-garden.glb",
+      "size": [
+        23,
+        18
+      ],
+      "description": "树丛形成边界，两条园路通向喷泉、坐凳和廊架。",
+      "thumbnail": "/assets/v6/plans/urban-garden.png",
+      "plan": "/assets/v6/plans/urban-garden-plan.png",
+      "navigation": "/assets/v6/plans/urban-garden.nav.json",
+      "legacyNavigation": "/assets/v6/urban-garden.nav.json",
+      "license": "COFATE 原创空间",
+      "approximate": true,
+      "capacity": 80
+    },
+    {
+      "id": "family-living-room",
+      "name": "家庭客厅",
+      "category": "home",
+      "model": "/assets/v6/plans/family-living-room.glb",
+      "size": [
+        7.6,
+        6.4
+      ],
+      "description": "两张双人沙发围成会客区，电视和书架沿窗墙两端布置。",
+      "thumbnail": "/assets/v6/plans/family-living-room.png",
+      "plan": "/assets/v6/plans/family-living-room-plan.png",
+      "navigation": "/assets/v6/plans/family-living-room.nav.json",
+      "legacyNavigation": "/assets/v6/family-living-room.nav.json",
+      "license": "COFATE 原创 + Poly Haven CC0",
+      "approximate": true,
+      "capacity": 15
+    },
+    {
+      "id": "family-kitchen",
+      "name": "家庭厨房",
+      "category": "home",
+      "model": "/assets/v6/plans/family-kitchen.glb",
+      "size": [
+        5.4,
+        4.5
+      ],
+      "description": "冰箱、水槽和操作台沿两面墙排成 L 形，中间留出备餐动线。",
+      "thumbnail": "/assets/v6/plans/family-kitchen.png",
+      "plan": "/assets/v6/plans/family-kitchen-plan.png",
+      "navigation": "/assets/v6/plans/family-kitchen.nav.json",
+      "legacyNavigation": "/assets/v6/family-kitchen.nav.json",
+      "license": "COFATE 原创 + Poly Haven CC0",
+      "approximate": true,
+      "capacity": 9
+    },
+    {
+      "id": "home-bedroom",
+      "name": "家庭卧室",
+      "category": "home",
+      "model": "/assets/v6/plans/home-bedroom.glb",
+      "size": [
+        4.9,
+        4.4
+      ],
+      "description": "床头靠实墙，侧边留走道，窗旁设小书桌。",
+      "thumbnail": "/assets/v6/plans/home-bedroom.png",
+      "plan": "/assets/v6/plans/home-bedroom-plan.png",
+      "navigation": "/assets/v6/plans/home-bedroom.nav.json",
+      "legacyNavigation": "/assets/v6/home-bedroom.nav.json",
+      "license": "COFATE 原创 + Poly Haven CC0",
+      "approximate": true,
+      "capacity": 11
+    },
+    {
+      "id": "home-study",
+      "name": "居家书房",
+      "category": "home",
+      "model": "/assets/v6/plans/home-study.glb",
+      "size": [
+        4.9,
+        4.5
+      ],
+      "description": "靠墙书架、窗前书桌与对角的单独阅读位。",
+      "thumbnail": "/assets/v6/plans/home-study.png",
+      "plan": "/assets/v6/plans/home-study-plan.png",
+      "navigation": "/assets/v6/plans/home-study.nav.json",
+      "legacyNavigation": "/assets/v6/home-study.nav.json",
+      "license": "COFATE 原创 + Poly Haven CC0",
+      "approximate": true,
+      "capacity": 14
+    },
+    {
+      "id": "family-dining",
+      "name": "家庭餐厅",
+      "category": "home",
+      "model": "/assets/v6/plans/family-dining.glb",
+      "size": [
+        6.7,
+        5.5
+      ],
+      "description": "中央餐桌与靠墙餐边柜之间留出上菜和拉椅空间。",
+      "thumbnail": "/assets/v6/plans/family-dining.png",
+      "plan": "/assets/v6/plans/family-dining-plan.png",
+      "navigation": "/assets/v6/plans/family-dining.nav.json",
+      "legacyNavigation": "/assets/v6/family-dining.nav.json",
+      "license": "COFATE 原创 + Poly Haven CC0",
+      "approximate": true,
+      "capacity": 25
+    },
+    {
+      "id": "home-workshop",
+      "name": "家庭工坊",
+      "category": "home",
+      "model": "/assets/v6/plans/home-workshop.glb",
+      "size": [
+        7.6,
+        5.8
+      ],
+      "description": "工具柜与操作台分两侧，中央用于组装与走动。",
+      "thumbnail": "/assets/v6/plans/home-workshop.png",
+      "plan": "/assets/v6/plans/home-workshop-plan.png",
+      "navigation": "/assets/v6/plans/home-workshop.nav.json",
+      "legacyNavigation": "/assets/v6/home-workshop.nav.json",
+      "license": "COFATE 原创 + Poly Haven CC0",
+      "approximate": true,
+      "capacity": 37
+    },
+    {
+      "id": "neighborhood-clinic",
+      "name": "社区诊所",
+      "category": "home",
+      "model": "/assets/v6/plans/neighborhood-clinic.glb",
+      "size": [
+        10,
+        8.2
+      ],
+      "description": "候诊座位面对接待台，实体隔断后是独立问诊区。",
+      "thumbnail": "/assets/v6/plans/neighborhood-clinic.png",
+      "plan": "/assets/v6/plans/neighborhood-clinic-plan.png",
+      "navigation": "/assets/v6/plans/neighborhood-clinic.nav.json",
+      "license": "COFATE 原创 + Poly Haven CC0",
+      "approximate": true,
+      "capacity": 30
+    },
+    {
+      "id": "pocket-plaza",
+      "name": "街角口袋广场",
+      "category": "city",
+      "model": "/assets/v6/plans/pocket-plaza.glb",
+      "size": [
+        13,
+        12
+      ],
+      "description": "路口小广场，外围布置绿化和座椅，中部保留穿行空间。",
+      "thumbnail": "/assets/v6/plans/pocket-plaza.png",
+      "plan": "/assets/v6/plans/pocket-plaza-plan.png",
+      "navigation": "/assets/v6/plans/pocket-plaza.nav.json",
+      "license": "COFATE 原创空间",
+      "approximate": true,
+      "capacity": 80
+    },
+    {
+      "id": "campus-canteen",
+      "name": "校园食堂",
+      "category": "campus",
+      "model": "/assets/v6/plans/campus-canteen.glb",
+      "size": [
+        16,
+        12
+      ],
+      "description": "供餐档口沿墙排开，餐桌以中间通道分成两区。",
+      "thumbnail": "/assets/v6/plans/campus-canteen.png",
+      "plan": "/assets/v6/plans/campus-canteen-plan.png",
+      "navigation": "/assets/v6/plans/campus-canteen.nav.json",
+      "license": "COFATE 原创 + Poly Haven CC0",
+      "approximate": true,
+      "capacity": 80
+    },
+    {
+      "id": "lecture-theatre",
+      "name": "阶梯教室",
+      "category": "campus",
+      "model": "/assets/v6/plans/lecture-theatre.glb",
+      "size": [
+        14,
+        15
+      ],
+      "description": "前方讲台与屏幕，后方为抬高的固定排座。可活动区位于主通道与讲台前。",
+      "thumbnail": "/assets/v6/plans/lecture-theatre.png",
+      "plan": "/assets/v6/plans/lecture-theatre-plan.png",
+      "navigation": "/assets/v6/plans/lecture-theatre.nav.json",
+      "license": "COFATE 原创 + Poly Haven CC0",
+      "approximate": true,
+      "capacity": 80
+    },
+    {
+      "id": "campus-square",
+      "name": "校园广场",
+      "category": "campus",
+      "model": "/assets/v6/plans/campus-square.glb",
+      "size": [
+        24,
+        20
+      ],
+      "description": "教学楼入口前的大广场，留出中央穿行轴线，两侧是花坛与休息座椅。",
+      "thumbnail": "/assets/v6/plans/campus-square.png",
+      "plan": "/assets/v6/plans/campus-square-plan.png",
+      "navigation": "/assets/v6/plans/campus-square.nav.json",
+      "license": "COFATE 原创空间",
+      "approximate": true,
+      "capacity": 80
+    },
+    {
+      "id": "sports-hall",
+      "name": "室内体育馆",
+      "category": "campus",
+      "model": "/assets/v6/plans/sports-hall.glb",
+      "size": [
+        34,
+        21
+      ],
+      "description": "标准尺度球场与场边替补席，器材区和观众席分列两侧。",
+      "thumbnail": "/assets/v6/plans/sports-hall.png",
+      "plan": "/assets/v6/plans/sports-hall-plan.png",
+      "navigation": "/assets/v6/plans/sports-hall.nav.json",
+      "license": "COFATE 原创 + Poly Haven CC0",
+      "approximate": true,
+      "capacity": 80
+    },
+    {
+      "id": "convenience-store",
+      "name": "街区便利店",
+      "category": "city",
+      "model": "/assets/v6/plans/convenience-store.glb",
+      "size": [
+        6.9,
+        7.1
+      ],
+      "description": "小型货架形成窄通道，冷柜靠后墙，收银台临近出口。",
+      "thumbnail": "/assets/v6/plans/convenience-store.png",
+      "plan": "/assets/v6/plans/convenience-store-plan.png",
+      "navigation": "/assets/v6/plans/convenience-store.nav.json",
+      "license": "COFATE 原创 + Poly Haven CC0",
+      "approximate": true,
+      "capacity": 10
+    },
+    {
+      "id": "supermarket",
+      "name": "社区超市",
+      "category": "city",
+      "model": "/assets/v6/plans/supermarket.glb",
+      "size": [
+        19.5,
+        15
+      ],
+      "description": "入口主通道连接多列陈列货架，冷藏柜沿后墙，收银排队区靠出口。",
+      "thumbnail": "/assets/v6/plans/supermarket.png",
+      "plan": "/assets/v6/plans/supermarket-plan.png",
+      "navigation": "/assets/v6/plans/supermarket.nav.json",
+      "license": "COFATE 原创 + Poly Haven CC0",
+      "approximate": true,
+      "capacity": 80
+    },
+    {
+      "id": "metro-station",
+      "name": "地铁站厅",
+      "category": "city",
+      "model": "/assets/v6/plans/metro-station.glb",
+      "size": [
+        21,
+        12
+      ],
+      "description": "入口与闸机之间设售票和问询，闸机后有候车信息和通往站台的出入口。",
+      "thumbnail": "/assets/v6/plans/metro-station.png",
+      "plan": "/assets/v6/plans/metro-station-plan.png",
+      "navigation": "/assets/v6/plans/metro-station.nav.json",
+      "license": "COFATE 原创 + Poly Haven CC0",
+      "approximate": true,
+      "capacity": 80
+    },
+    {
+      "id": "startup-studio",
+      "name": "创业公司办公室",
+      "category": "office",
+      "model": "/assets/v6/plans/startup-studio.glb",
+      "size": [
+        13.8,
+        10.2
+      ],
+      "description": "两组工位、项目白板和一处随时可以讨论的开放式休息区。",
+      "thumbnail": "/assets/v6/plans/startup-studio.png",
+      "plan": "/assets/v6/plans/startup-studio-plan.png",
+      "navigation": "/assets/v6/plans/startup-studio.nav.json",
+      "license": "COFATE 原创 + Poly Haven CC0",
+      "approximate": true,
+      "capacity": 62
+    },
+    {
+      "id": "data-center",
+      "name": "数据中心",
+      "category": "office",
+      "model": "/assets/v6/plans/data-center.glb",
+      "size": [
+        13.5,
+        9.5
+      ],
+      "description": "机柜两列相向围成冷通道，入口有运维工位与配电柜。",
+      "thumbnail": "/assets/v6/plans/data-center.png",
+      "plan": "/assets/v6/plans/data-center-plan.png",
+      "navigation": "/assets/v6/plans/data-center.nav.json",
+      "license": "COFATE 原创 + Poly Haven CC0",
+      "approximate": true,
+      "capacity": 75
+    }
+  ],
+  "characters": [
+    {
+      "id": "student-organizer",
+      "name": "张明",
+      "role": "学生社团组织者",
+      "identity": "学生社团组织者",
+      "category": "campus",
+      "model": "/assets/v6/student-organizer.glb",
+      "appearance": 0,
+      "presentation": "male",
+      "outfit": "hoodie",
+      "thumbnail": "/assets/v6/student-organizer.png",
+      "personality": "外向，喜欢组织游戏和社交",
+      "goal": "让室友在期末前也能一起活动",
+      "background": "上周筹办了院系联谊",
+      "initial_memory": [
+        "上周筹办了院系联谊"
+      ],
+      "voice": "未绑定音色",
+      "license": "Quaternius Animated Men Pack · CC0 + COFATE 改编",
+      "approximate": true
+    },
+    {
+      "id": "student-scholar",
+      "name": "李阳",
+      "role": "本科研究助理",
+      "identity": "本科研究助理",
+      "category": "campus",
+      "model": "/assets/v6/student-scholar.glb",
+      "appearance": 4,
+      "presentation": "female",
+      "outfit": "cardigan",
+      "thumbnail": "/assets/v6/student-scholar.png",
+      "personality": "内向，理性，喜欢学习和独处",
+      "goal": "把课程项目的实验记录整理清楚",
+      "background": "刚借到了研究方法教材",
+      "initial_memory": [
+        "刚借到了研究方法教材"
+      ],
+      "voice": "未绑定音色",
+      "license": "Quaternius Animated Women Pack · CC0 + COFATE 改编",
+      "approximate": true
+    },
+    {
+      "id": "student-comedian",
+      "name": "王浩",
+      "role": "校园广播成员",
+      "identity": "校园广播成员",
+      "category": "campus",
+      "model": "/assets/v6/student-comedian.glb",
+      "appearance": 2,
+      "presentation": "male",
+      "outfit": "field",
+      "thumbnail": "/assets/v6/student-comedian.png",
+      "personality": "幽默、好奇，愿意尝试新点子",
+      "goal": "找到能让大家一起放松的活动",
+      "background": "昨天在节目里讲了一个新段子",
+      "initial_memory": [
+        "昨天在节目里讲了一个新段子"
+      ],
+      "voice": "未绑定音色",
+      "license": "Quaternius Animated Men Pack · CC0 + COFATE 改编",
+      "approximate": true
+    },
+    {
+      "id": "student-steward",
+      "name": "陈宇",
+      "role": "生活委员",
+      "identity": "生活委员",
+      "category": "campus",
+      "model": "/assets/v6/student-steward.glb",
+      "appearance": 5,
+      "presentation": "female",
+      "outfit": "blazer",
+      "thumbnail": "/assets/v6/student-steward.png",
+      "personality": "认真，注重公平和公共空间",
+      "goal": "协商出可持续的宿舍分工",
+      "background": "近期整理公共桌面时发现空间不足",
+      "initial_memory": [
+        "近期整理公共桌面时发现空间不足"
+      ],
+      "voice": "未绑定音色",
+      "license": "Quaternius Animated Women Pack · CC0 + COFATE 改编",
+      "approximate": true
+    },
+    {
+      "id": "lecturer",
+      "name": "徐川",
+      "role": "讲师",
+      "identity": "讲师",
+      "category": "campus",
+      "model": "/assets/v6/lecturer.glb",
+      "appearance": 3,
+      "presentation": "male",
+      "outfit": "blazer",
+      "thumbnail": "/assets/v6/lecturer.png",
+      "personality": "耐心、严谨，善于鼓励同学",
+      "goal": "改进课程作业的反馈质量",
+      "background": "刚完成一轮课程评估",
+      "initial_memory": [
+        "刚完成一轮课程评估"
+      ],
+      "voice": "未绑定音色",
+      "license": "Quaternius Animated Men Pack · CC0 + COFATE 改编",
+      "approximate": true
+    },
+    {
+      "id": "librarian",
+      "name": "林潇",
+      "role": "图书管理员",
+      "identity": "图书管理员",
+      "category": "campus",
+      "model": "/assets/v6/librarian.glb",
+      "appearance": 7,
+      "presentation": "female",
+      "outfit": "cardigan",
+      "thumbnail": "/assets/v6/librarian.png",
+      "personality": "沉静，偏爱有条理的服务",
+      "goal": "降低热门图书的等候时间",
+      "background": "读者刚建议延长阅览时间",
+      "initial_memory": [
+        "读者刚建议延长阅览时间"
+      ],
+      "voice": "未绑定音色",
+      "license": "Quaternius Animated Women Pack · CC0 + COFATE 改编",
+      "approximate": true
+    },
+    {
+      "id": "founder",
+      "name": "程远",
+      "role": "企业创始人",
+      "identity": "企业创始人",
+      "category": "office",
+      "model": "/assets/v6/founder.glb",
+      "appearance": 3,
+      "presentation": "male",
+      "outfit": "blazer",
+      "thumbnail": "/assets/v6/founder.png",
+      "personality": "果断、外向，重视现金流",
+      "goal": "在预算内扩大客户群",
+      "background": "本月与团队核对了续约情况",
+      "initial_memory": [
+        "本月与团队核对了续约情况"
+      ],
+      "voice": "未绑定音色",
+      "license": "Quaternius Animated Men Pack · CC0 + COFATE 改编",
+      "approximate": true
+    },
+    {
+      "id": "engineering-lead",
+      "name": "高岑",
+      "role": "技术负责人",
+      "identity": "技术负责人",
+      "category": "office",
+      "model": "/assets/v6/engineering-lead.glb",
+      "appearance": 5,
+      "presentation": "female",
+      "outfit": "field",
+      "thumbnail": "/assets/v6/engineering-lead.png",
+      "personality": "审慎，倾向用小实验验证想法",
+      "goal": "降低关键系统维护成本",
+      "background": "近期复盘了一次发布延误",
+      "initial_memory": [
+        "近期复盘了一次发布延误"
+      ],
+      "voice": "未绑定音色",
+      "license": "Quaternius Animated Women Pack · CC0 + COFATE 改编",
+      "approximate": true
+    },
+    {
+      "id": "product-manager",
+      "name": "周宁",
+      "role": "产品经理",
+      "identity": "产品经理",
+      "category": "office",
+      "model": "/assets/v6/product-manager.glb",
+      "appearance": 4,
+      "presentation": "female",
+      "outfit": "cardigan",
+      "thumbnail": "/assets/v6/product-manager.png",
+      "personality": "好奇，注重协商及用户价值",
+      "goal": "让下一版功能解决主要痛点",
+      "background": "上次访谈中客户谈到了操作负担",
+      "initial_memory": [
+        "上次访谈中客户谈到了操作负担"
+      ],
+      "voice": "未绑定音色",
+      "license": "Quaternius Animated Women Pack · CC0 + COFATE 改编",
+      "approximate": true
+    },
+    {
+      "id": "software-developer",
+      "name": "梁澈",
+      "role": "软件开发人员",
+      "identity": "软件开发人员",
+      "category": "office",
+      "model": "/assets/v6/software-developer.glb",
+      "appearance": 1,
+      "presentation": "male",
+      "outfit": "hoodie",
+      "thumbnail": "/assets/v6/software-developer.png",
+      "personality": "安静务实，喜欢专注解决问题",
+      "goal": "按期交付并保持测试覆盖",
+      "background": "昨天发现一个重复的人工步骤",
+      "initial_memory": [
+        "昨天发现一个重复的人工步骤"
+      ],
+      "voice": "未绑定音色",
+      "license": "Quaternius Animated Men Pack · CC0 + COFATE 改编",
+      "approximate": true
+    },
+    {
+      "id": "sales-representative",
+      "name": "何帆",
+      "role": "销售代表",
+      "identity": "销售代表",
+      "category": "office",
+      "model": "/assets/v6/sales-representative.glb",
+      "appearance": 7,
+      "presentation": "female",
+      "outfit": "blazer",
+      "thumbnail": "/assets/v6/sales-representative.png",
+      "personality": "外向，善于倾听",
+      "goal": "为现有客户提出更适配的方案",
+      "background": "刚收到两个客户的续约反馈",
+      "initial_memory": [
+        "刚收到两个客户的续约反馈"
+      ],
+      "voice": "未绑定音色",
+      "license": "Quaternius Animated Women Pack · CC0 + COFATE 改编",
+      "approximate": true
+    },
+    {
+      "id": "accountant",
+      "name": "许衡",
+      "role": "财务人员",
+      "identity": "财务人员",
+      "category": "office",
+      "model": "/assets/v6/accountant.glb",
+      "appearance": 0,
+      "presentation": "male",
+      "outfit": "cardigan",
+      "thumbnail": "/assets/v6/accountant.png",
+      "personality": "严谨，习惯提前评估风险",
+      "goal": "让预算调整有可追溯的依据",
+      "background": "最近梳理过一季运营成本",
+      "initial_memory": [
+        "最近梳理过一季运营成本"
+      ],
+      "voice": "未绑定音色",
+      "license": "Quaternius Animated Men Pack · CC0 + COFATE 改编",
+      "approximate": true
+    },
+    {
+      "id": "city-planner",
+      "name": "江遥",
+      "role": "城市规划师",
+      "identity": "城市规划师",
+      "category": "city",
+      "model": "/assets/v6/city-planner.glb",
+      "appearance": 5,
+      "presentation": "female",
+      "outfit": "blazer",
+      "thumbnail": "/assets/v6/city-planner.png",
+      "personality": "系统化，重视公众意见",
+      "goal": "平衡住房与公共设施的布局",
+      "background": "上次社区会议讨论了交通接驳",
+      "initial_memory": [
+        "上次社区会议讨论了交通接驳"
+      ],
+      "voice": "未绑定音色",
+      "license": "Quaternius Animated Women Pack · CC0 + COFATE 改编",
+      "approximate": true
+    },
+    {
+      "id": "transit-worker",
+      "name": "马跃",
+      "role": "公交调度员",
+      "identity": "公交调度员",
+      "category": "city",
+      "model": "/assets/v6/transit-worker.glb",
+      "appearance": 2,
+      "presentation": "male",
+      "outfit": "field",
+      "thumbnail": "/assets/v6/transit-worker.png",
+      "personality": "反应快，善于现场协调",
+      "goal": "缓解高峰时的集中候车",
+      "background": "一条支线最近调整了班次",
+      "initial_memory": [
+        "一条支线最近调整了班次"
+      ],
+      "voice": "未绑定音色",
+      "license": "Quaternius Animated Men Pack · CC0 + COFATE 改编",
+      "approximate": true
+    },
+    {
+      "id": "shop-owner",
+      "name": "唐安",
+      "role": "街区店主",
+      "identity": "街区店主",
+      "category": "city",
+      "model": "/assets/v6/shop-owner.glb",
+      "appearance": 4,
+      "presentation": "female",
+      "outfit": "apron",
+      "thumbnail": "/assets/v6/shop-owner.png",
+      "personality": "热心，关注社区变化",
+      "goal": "维持小店收入与邻里关系",
+      "background": "节日市集给店里带来新顾客",
+      "initial_memory": [
+        "节日市集给店里带来新顾客"
+      ],
+      "voice": "未绑定音色",
+      "license": "Quaternius Animated Women Pack · CC0 + COFATE 改编",
+      "approximate": true
+    },
+    {
+      "id": "community-worker",
+      "name": "杜青",
+      "role": "社区工作者",
+      "identity": "社区工作者",
+      "category": "city",
+      "model": "/assets/v6/community-worker.glb",
+      "appearance": 6,
+      "presentation": "female",
+      "outfit": "hoodie",
+      "thumbnail": "/assets/v6/community-worker.png",
+      "personality": "有耐心，愿意调解不同需求",
+      "goal": "让公共空间对老人和儿童友好",
+      "background": "住户反映公园长椅偏少",
+      "initial_memory": [
+        "住户反映公园长椅偏少"
+      ],
+      "voice": "未绑定音色",
+      "license": "Quaternius Animated Women Pack · CC0 + COFATE 改编",
+      "approximate": true
+    },
+    {
+      "id": "landscape-worker",
+      "name": "陆原",
+      "role": "园林养护员",
+      "identity": "园林养护员",
+      "category": "city",
+      "model": "/assets/v6/landscape-worker.glb",
+      "appearance": 1,
+      "presentation": "male",
+      "outfit": "apron",
+      "thumbnail": "/assets/v6/landscape-worker.png",
+      "personality": "踏实，熟悉季节变化",
+      "goal": "提高社区绿地的养护效率",
+      "background": "刚检查过树池的灌溉情况",
+      "initial_memory": [
+        "刚检查过树池的灌溉情况"
+      ],
+      "voice": "未绑定音色",
+      "license": "Quaternius Animated Men Pack · CC0 + COFATE 改编",
+      "approximate": true
+    },
+    {
+      "id": "urban-analyst",
+      "name": "韩哲",
+      "role": "城市数据分析员",
+      "identity": "城市数据分析员",
+      "category": "city",
+      "model": "/assets/v6/urban-analyst.glb",
+      "appearance": 3,
+      "presentation": "male",
+      "outfit": "cardigan",
+      "thumbnail": "/assets/v6/urban-analyst.png",
+      "personality": "理性、谨慎，对未知保持好奇",
+      "goal": "把就业变化与人口流动放在一起分析",
+      "background": "上月更新了街区调查问卷",
+      "initial_memory": [
+        "上月更新了街区调查问卷"
+      ],
+      "voice": "未绑定音色",
+      "license": "Quaternius Animated Men Pack · CC0 + COFATE 改编",
+      "approximate": true
+    },
+    {
+      "id": "caregiver",
+      "name": "杨和",
+      "role": "家庭照护者",
+      "identity": "家庭照护者",
+      "category": "home",
+      "model": "/assets/v6/caregiver.glb",
+      "appearance": 7,
+      "presentation": "female",
+      "outfit": "cardigan",
+      "thumbnail": "/assets/v6/caregiver.png",
+      "personality": "细致、体贴，重视家人节奏",
+      "goal": "平衡日常照护与休息",
+      "background": "刚讨论过家里的轮值安排",
+      "initial_memory": [
+        "刚讨论过家里的轮值安排"
+      ],
+      "voice": "未绑定音色",
+      "license": "Quaternius Animated Women Pack · CC0 + COFATE 改编",
+      "approximate": true
+    },
+    {
+      "id": "remote-worker",
+      "name": "顾言",
+      "role": "远程工作者",
+      "identity": "远程工作者",
+      "category": "home",
+      "model": "/assets/v6/remote-worker.glb",
+      "appearance": 0,
+      "presentation": "male",
+      "outfit": "hoodie",
+      "thumbnail": "/assets/v6/remote-worker.png",
+      "personality": "独立，喜欢清静的工作环境",
+      "goal": "划分工作时间与家庭时间",
+      "background": "昨天的线上会议与家务安排冲突",
+      "initial_memory": [
+        "昨天的线上会议与家务安排冲突"
+      ],
+      "voice": "未绑定音色",
+      "license": "Quaternius Animated Men Pack · CC0 + COFATE 改编",
+      "approximate": true
+    },
+    {
+      "id": "retired-teacher",
+      "name": "罗砚",
+      "role": "退休教师",
+      "identity": "退休教师",
+      "category": "home",
+      "model": "/assets/v6/retired-teacher.glb",
+      "appearance": 5,
+      "presentation": "female",
+      "outfit": "blazer",
+      "thumbnail": "/assets/v6/retired-teacher.png",
+      "personality": "亲切，享受阅读和交流",
+      "goal": "与家人共同建立阅读习惯",
+      "background": "上周整理出了旧藏书",
+      "initial_memory": [
+        "上周整理出了旧藏书"
+      ],
+      "voice": "未绑定音色",
+      "license": "Quaternius Animated Women Pack · CC0 + COFATE 改编",
+      "approximate": true
+    },
+    {
+      "id": "apprentice",
+      "name": "方野",
+      "role": "工坊学徒",
+      "identity": "工坊学徒",
+      "category": "home",
+      "model": "/assets/v6/apprentice.glb",
+      "appearance": 2,
+      "presentation": "male",
+      "outfit": "field",
+      "thumbnail": "/assets/v6/apprentice.png",
+      "personality": "喜欢动手，愿意请教",
+      "goal": "独立完成一件小家具",
+      "background": "刚学会辨认几种常用连接件",
+      "initial_memory": [
+        "刚学会辨认几种常用连接件"
+      ],
+      "voice": "未绑定音色",
+      "license": "Quaternius Animated Men Pack · CC0 + COFATE 改编",
+      "approximate": true
+    },
+    {
+      "id": "family-cook",
+      "name": "沈知",
+      "role": "家庭厨师",
+      "identity": "家庭厨师",
+      "category": "home",
+      "model": "/assets/v6/family-cook.glb",
+      "appearance": 6,
+      "presentation": "female",
+      "outfit": "apron",
+      "thumbnail": "/assets/v6/family-cook.png",
+      "personality": "热情，善于统筹",
+      "goal": "改进家庭采购与备餐计划",
+      "background": "晚饭时家人提出了新的口味偏好",
+      "initial_memory": [
+        "晚饭时家人提出了新的口味偏好"
+      ],
+      "voice": "未绑定音色",
+      "license": "Quaternius Animated Women Pack · CC0 + COFATE 改编",
+      "approximate": true
+    },
+    {
+      "id": "freelancer",
+      "name": "严松",
+      "role": "自由职业者",
+      "identity": "自由职业者",
+      "category": "home",
+      "model": "/assets/v6/freelancer.glb",
+      "appearance": 1,
+      "presentation": "male",
+      "outfit": "cardigan",
+      "thumbnail": "/assets/v6/freelancer.png",
+      "personality": "灵活，偏好独立安排生活",
+      "goal": "稳定项目收入并预留陪伴时间",
+      "background": "最近收到一份短期项目邀约",
+      "initial_memory": [
+        "最近收到一份短期项目邀约"
+      ],
+      "voice": "未绑定音色",
+      "license": "Quaternius Animated Men Pack · CC0 + COFATE 改编",
+      "approximate": true
+    },
+    {
+      "id": "archivist",
+      "name": "沈砚秋",
+      "role": "古风 · 藏书人",
+      "identity": "古风 · 藏书人",
+      "category": "campus",
+      "model": "/assets/v6/archivist.glb",
+      "appearance": 5,
+      "presentation": "female",
+      "outfit": "scholar",
+      "thumbnail": "/assets/v6/archivist.png",
+      "personality": "沉静，喜欢整理书册",
+      "goal": "整理散佚书目",
+      "background": "刚收到一箱未校订的抄本",
+      "initial_memory": [
+        "刚收到一箱未校订的抄本"
+      ],
+      "voice": "未绑定音色",
+      "license": "Quaternius Animated Women Pack · CC0 + COFATE 改编",
+      "approximate": true
+    },
+    {
+      "id": "courier",
+      "name": "顾行舟",
+      "role": "古风 · 行旅信使",
+      "identity": "古风 · 行旅信使",
+      "category": "city",
+      "model": "/assets/v6/courier.glb",
+      "appearance": 2,
+      "presentation": "male",
+      "outfit": "rider",
+      "thumbnail": "/assets/v6/courier.png",
+      "personality": "谨慎，熟悉街巷路线",
+      "goal": "守约送达托付的书信",
+      "background": "雨后刚从城南回来",
+      "initial_memory": [
+        "雨后刚从城南回来"
+      ],
+      "voice": "未绑定音色",
+      "license": "Quaternius Animated Men Pack · CC0 + COFATE 改编",
+      "approximate": true
+    }
+  ]
+}

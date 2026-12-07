@@ -1,0 +1,269 @@
+.asset-tools,
+.asset-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  flex-wrap: wrap;
+}
+.asset-tools {
+  margin: 0 0 1.4rem;
+}
+.asset-tools input {
+  flex: 1 1 13rem;
+}
+.asset-library button {
+  font: inherit;
+  color: var(--app-accent);
+  background: var(--app-panel);
+  border: 1px solid var(--app-border);
+  border-radius: 9px;
+  padding: 0.48rem 0.72rem;
+  cursor: pointer;
+}
+.asset-library button[aria-pressed="true"],
+.asset-actions button:first-child {
+  background: var(--app-active);
+  border-color: var(--app-field-border);
+}
+.asset-tools select {
+  width: auto;
+  max-width: 100%;
+}
+.asset-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(13.5rem, 100%), 1fr));
+  gap: 1rem;
+}
+.asset-tile {
+  border: 1px solid var(--app-border);
+  background: var(--app-panel);
+  border-radius: 14px;
+  overflow: hidden;
+}
+.asset-library button.asset-thumbnail {
+  display: block;
+  width: 100%;
+  border: 0;
+  padding: 0;
+  border-radius: 0;
+}
+.asset-thumbnail img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4/3;
+  object-fit: cover;
+}
+.asset-info {
+  padding: 0.85rem 1rem 1rem;
+}
+.asset-info h3 {
+  margin: 0.28rem 0 0.8rem;
+  font-size: 1.05rem;
+}
+.asset-actions button {
+  font-size: 0.87rem;
+  padding: 0.38rem 0.64rem;
+}
+.asset-view {
+  height: clamp(14rem, 42dvh, 28rem);
+  background: #233236;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.asset-view canvas {
+  touch-action: none;
+}
+.asset-render {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: #101314;
+}
+.asset-editor-layout {
+  display: grid;
+  grid-template-columns: minmax(10rem, 0.72fr) minmax(0, 1.8fr);
+  align-items: start;
+  gap: clamp(1rem, 2.5vw, 1.6rem);
+}
+.asset-editor-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.asset-editor-fields > :first-child,
+.asset-editor-fields > :has(textarea):not(.asset-editor-half),
+.asset-editor-fields > [role="alert"] {
+  grid-column: 1 / -1;
+}
+.asset-editor-fields textarea {
+  resize: vertical;
+}
+.asset-editor-preview {
+  position: sticky;
+  top: 0;
+  margin: 0;
+  overflow: hidden;
+  background: var(--app-bg);
+  border: 1px solid var(--app-border);
+  border-radius: 12px;
+}
+.asset-editor-preview img {
+  width: 100%;
+  aspect-ratio: 4 / 4.5;
+  object-fit: contain;
+  background: #35464a;
+}
+.asset-editor-preview figcaption {
+  padding: 0.55rem 0.7rem;
+  color: var(--app-muted);
+  font-size: 0.85rem;
+}
+@media (max-width: 600px) {
+  .asset-editor-layout,
+  .asset-editor-fields {
+    grid-template-columns: 1fr;
+  }
+  .asset-editor-preview {
+    display: flex;
+    align-items: center;
+    position: static;
+  }
+  .asset-editor-preview img {
+    width: 4rem;
+    aspect-ratio: 1;
+  }
+}
+.asset-thumbnail {
+  position: relative;
+}
+.asset-area {
+  position: absolute;
+  bottom: 0.65rem;
+  right: 0.7rem;
+  padding: 0.25rem 0.55rem;
+  border-radius: 0.35rem;
+  color: #f6eee1;
+  background: #161d20e8;
+  font-variant-numeric: tabular-nums;
+}
+.asset-description {
+  color: #a7b6b3;
+  margin: 0 0 0.85rem;
+  line-height: 1.5;
+  font-size: 0.87rem;
+}
+.asset-scene .asset-thumbnail img {
+  aspect-ratio: 16 / 10;
+  object-fit: contain;
+  background: #35464a;
+}
+.asset-character .asset-thumbnail img {
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: center;
+  background: #63747d;
+}
+.asset-view-studio,
+.asset-view-studio .asset-render {
+  background: #63747d;
+}
+.asset-view-switch {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0 0 0.6rem;
+}
+.asset-view-switch [aria-pressed="true"] {
+  background: var(--app-active);
+  border-color: var(--app-field-border);
+}
+.asset-plan {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: #27383b;
+}
+.wizard-scene-preview {
+  margin: 0 0 1rem;
+  color: #a7b6b3;
+}
+.wizard-scene-preview img {
+  display: block;
+  width: min(100%, 420px);
+  border-radius: 0.5rem;
+}
+.wizard-scene-preview figcaption {
+  margin-top: 0.5rem;
+}
+.wizard-character-look {
+  display: grid;
+  grid-template-columns: 96px 1fr;
+  gap: 1rem;
+  align-items: center;
+}
+.wizard-character-look img {
+  width: 96px;
+  border-radius: 0.5rem;
+}
+@media (max-width: 600px) {
+  .asset-tools {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+  }
+  .asset-tools input {
+    grid-column: 1 / -1;
+  }
+  .asset-tools select {
+    width: 100%;
+    min-width: 0;
+    padding-inline: 0.55rem 1.4rem;
+  }
+  .asset-library .asset-tools button,
+  .asset-actions button {
+    min-height: 44px;
+  }
+  .asset-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.65rem;
+  }
+  .asset-info {
+    padding: 0.65rem;
+    overflow-wrap: anywhere;
+  }
+  .asset-info h3 {
+    margin: 0.25rem 0 0.45rem;
+    font-size: 0.95rem;
+  }
+  .asset-actions {
+    gap: 0.3rem;
+  }
+  .asset-actions button {
+    padding-inline: 0.42rem;
+    flex: 1 0 max-content;
+  }
+  .asset-area {
+    bottom: 0.35rem;
+    right: 0.4rem;
+    padding: 0.16rem 0.28rem;
+    font-size: 0.72rem;
+  }
+  .asset-view {
+    height: clamp(10rem, 34dvh, 21rem);
+  }
+  .asset-view-switch button {
+    min-height: 40px;
+  }
+  .wizard-character-look {
+    grid-template-columns: minmax(3.5rem, 4.5rem) minmax(0, 1fr);
+    gap: 0.6rem;
+  }
+  .wizard-character-look img {
+    width: 100%;
+  }
+}
+@media (max-width: 350px) {
+  .asset-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

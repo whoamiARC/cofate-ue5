@@ -1,0 +1,98 @@
+.v6-pane {
+  max-width: 70rem;
+  margin: 1rem auto;
+  padding: clamp(0.8rem, 2vw, 2rem);
+  color: var(--app-ink);
+  background: var(--app-panel);
+  border: 1px solid var(--app-border);
+  border-radius: 14px;
+}
+.v6-pane header,
+.v6-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  flex-wrap: wrap;
+}
+.v6-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+  gap: 0.8rem;
+}
+.v6-pane label {
+  display: grid;
+  gap: 0.4rem;
+  margin: 0.75rem 0;
+}
+.v6-pane label > select {
+  max-width: 28rem;
+}
+.v6-pane button,
+.room-head > a:not(.room-home, .world-exit) {
+  color: var(--app-accent);
+  background: var(--app-panel);
+  border: 1px solid var(--app-border);
+  border-radius: 9px;
+  padding: 0.4rem 0.7rem;
+  cursor: pointer;
+}
+.v6-pane button:disabled {
+  opacity: 0.5;
+}
+.v6-pane a {
+  color: var(--app-accent);
+}
+.v6-pane article {
+  padding: 0.7rem;
+  border-bottom: 1px solid var(--app-border);
+}
+.v6-pane details {
+  padding: 0.6rem 0;
+}
+.v6-pane pre {
+  max-height: 20rem;
+  overflow: auto;
+}
+.v6-pane .replay-scene {
+  height: clamp(18rem, 53vh, 40rem);
+  width: 100%;
+  position: relative;
+}
+.replay-scene > .stage {
+  position: absolute;
+  inset: 0;
+}
+.v6-pane input[type="range"] {
+  padding: 0;
+}
+.dashboard > aside {
+  overflow: auto;
+  max-height: 100dvh;
+}
+.v6-controls {
+  margin: 1rem 0;
+}
+.room-head a {
+  font-size: 0.85rem;
+}
+.v6-pane h2 {
+  font-size: 1.35rem;
+}
+.v6-pane form {
+  width: 100%;
+  max-width: none;
+}
+@media (max-width: 600px) {
+  .v6-pane {
+    overflow-wrap: anywhere;
+  }
+  .v6-pane label > select {
+    max-width: 100%;
+  }
+  .v6-pane button {
+    min-height: 44px;
+  }
+  .v6-pane .replay-scene {
+    height: clamp(15rem, 51svh, 26rem);
+  }
+}

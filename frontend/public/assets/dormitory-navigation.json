@@ -1,0 +1,533 @@
+{
+  "schema": 1,
+  "unit": "metre",
+  "floor": [
+    -5,
+    -4,
+    5,
+    4
+  ],
+  "actorRadius": 0.23,
+  "obstacles": {
+    "Door": [
+      -4.905,
+      -0.705,
+      -4.63,
+      0.705
+    ],
+    "Wardrobe_1": [
+      -1.885,
+      -3.91,
+      -0.975,
+      -3.145
+    ],
+    "Wardrobe_2": [
+      0.975,
+      -3.91,
+      1.885,
+      -3.145
+    ],
+    "Basin": [
+      -0.475,
+      -3.92,
+      0.475,
+      -3.265
+    ],
+    "Bed_1": [
+      -4.795,
+      -3.005,
+      -2.545,
+      -1.955
+    ],
+    "Desk_1": [
+      -4.425,
+      -1.835,
+      -2.875,
+      -1.165
+    ],
+    "Chair_1": [
+      -3.895,
+      -1.115,
+      -3.405,
+      -0.604
+    ],
+    "Bed_2": [
+      2.545,
+      -3.005,
+      4.795,
+      -1.955
+    ],
+    "Desk_2": [
+      2.875,
+      -1.835,
+      4.425,
+      -1.165
+    ],
+    "Chair_2": [
+      3.405,
+      -1.115,
+      3.895,
+      -0.604
+    ],
+    "Bed_3": [
+      -4.795,
+      2.055,
+      -2.545,
+      3.105
+    ],
+    "Desk_3": [
+      -4.425,
+      0.865,
+      -2.875,
+      1.535
+    ],
+    "Chair_3": [
+      -3.895,
+      1.585,
+      -3.405,
+      2.096
+    ],
+    "Bed_4": [
+      2.545,
+      2.055,
+      4.795,
+      3.105
+    ],
+    "Desk_4": [
+      2.875,
+      0.865,
+      4.425,
+      1.535
+    ],
+    "Chair_4": [
+      3.405,
+      1.585,
+      3.895,
+      2.096
+    ],
+    "SharedTable": [
+      -0.875,
+      0.7,
+      0.675,
+      1.46
+    ]
+  },
+  "interactions": {
+    "Bed_1": {
+      "approach": [
+        -1.98,
+        -2.48
+      ],
+      "dock": [
+        -3.65,
+        -2.48
+      ],
+      "height": 0.66,
+      "heading": -1.5707963267948966,
+      "resource": "bed0"
+    },
+    "Desk_1": {
+      "approach": [
+        -2.7,
+        -0.87
+      ],
+      "dock": [
+        -3.65,
+        -0.87
+      ],
+      "height": 0,
+      "heading": 3.141592653589793,
+      "resource": "seat0"
+    },
+    "Chair_1": {
+      "approach": [
+        -2.7,
+        -0.87
+      ],
+      "dock": [
+        -3.65,
+        -0.87
+      ],
+      "height": 0,
+      "heading": 3.141592653589793,
+      "resource": "seat0"
+    },
+    "Bottle_1": {
+      "approach": [
+        -2.7,
+        -0.87
+      ],
+      "dock": [
+        -3.65,
+        -0.87
+      ],
+      "height": 0,
+      "heading": 3.141592653589793,
+      "resource": "seat0"
+    },
+    "Book_1": {
+      "approach": [
+        -2.7,
+        -0.87
+      ],
+      "dock": [
+        -3.65,
+        -0.87
+      ],
+      "height": 0,
+      "heading": 3.141592653589793,
+      "resource": "seat0"
+    },
+    "Phone_1": {
+      "approach": [
+        -2.7,
+        -0.87
+      ],
+      "dock": [
+        -3.65,
+        -0.87
+      ],
+      "height": 0,
+      "heading": 3.141592653589793,
+      "resource": "seat0"
+    },
+    "Snack_1": {
+      "approach": [
+        -2.7,
+        -0.87
+      ],
+      "dock": [
+        -3.65,
+        -0.87
+      ],
+      "height": 0,
+      "heading": 3.141592653589793,
+      "resource": "seat0"
+    },
+    "Bed_2": {
+      "approach": [
+        1.98,
+        -2.48
+      ],
+      "dock": [
+        3.65,
+        -2.48
+      ],
+      "height": 0.66,
+      "heading": 1.5707963267948966,
+      "resource": "bed1"
+    },
+    "Desk_2": {
+      "approach": [
+        2.7,
+        -0.87
+      ],
+      "dock": [
+        3.65,
+        -0.87
+      ],
+      "height": 0,
+      "heading": 3.141592653589793,
+      "resource": "seat1"
+    },
+    "Chair_2": {
+      "approach": [
+        2.7,
+        -0.87
+      ],
+      "dock": [
+        3.65,
+        -0.87
+      ],
+      "height": 0,
+      "heading": 3.141592653589793,
+      "resource": "seat1"
+    },
+    "Bottle_2": {
+      "approach": [
+        2.7,
+        -0.87
+      ],
+      "dock": [
+        3.65,
+        -0.87
+      ],
+      "height": 0,
+      "heading": 3.141592653589793,
+      "resource": "seat1"
+    },
+    "Book_2": {
+      "approach": [
+        2.7,
+        -0.87
+      ],
+      "dock": [
+        3.65,
+        -0.87
+      ],
+      "height": 0,
+      "heading": 3.141592653589793,
+      "resource": "seat1"
+    },
+    "Phone_2": {
+      "approach": [
+        2.7,
+        -0.87
+      ],
+      "dock": [
+        3.65,
+        -0.87
+      ],
+      "height": 0,
+      "heading": 3.141592653589793,
+      "resource": "seat1"
+    },
+    "Snack_2": {
+      "approach": [
+        2.7,
+        -0.87
+      ],
+      "dock": [
+        3.65,
+        -0.87
+      ],
+      "height": 0,
+      "heading": 3.141592653589793,
+      "resource": "seat1"
+    },
+    "Bed_3": {
+      "approach": [
+        -1.98,
+        2.58
+      ],
+      "dock": [
+        -3.65,
+        2.58
+      ],
+      "height": 0.66,
+      "heading": -1.5707963267948966,
+      "resource": "bed2"
+    },
+    "Desk_3": {
+      "approach": [
+        -2.7,
+        1.77
+      ],
+      "dock": [
+        -3.65,
+        1.83
+      ],
+      "height": 0,
+      "heading": 3.141592653589793,
+      "resource": "seat2"
+    },
+    "Chair_3": {
+      "approach": [
+        -2.7,
+        1.77
+      ],
+      "dock": [
+        -3.65,
+        1.83
+      ],
+      "height": 0,
+      "heading": 3.141592653589793,
+      "resource": "seat2"
+    },
+    "Bottle_3": {
+      "approach": [
+        -2.7,
+        1.77
+      ],
+      "dock": [
+        -3.65,
+        1.83
+      ],
+      "height": 0,
+      "heading": 3.141592653589793,
+      "resource": "seat2"
+    },
+    "Book_3": {
+      "approach": [
+        -2.7,
+        1.77
+      ],
+      "dock": [
+        -3.65,
+        1.83
+      ],
+      "height": 0,
+      "heading": 3.141592653589793,
+      "resource": "seat2"
+    },
+    "Phone_3": {
+      "approach": [
+        -2.7,
+        1.77
+      ],
+      "dock": [
+        -3.65,
+        1.83
+      ],
+      "height": 0,
+      "heading": 3.141592653589793,
+      "resource": "seat2"
+    },
+    "Snack_3": {
+      "approach": [
+        -2.7,
+        1.77
+      ],
+      "dock": [
+        -3.65,
+        1.83
+      ],
+      "height": 0,
+      "heading": 3.141592653589793,
+      "resource": "seat2"
+    },
+    "Bed_4": {
+      "approach": [
+        1.98,
+        2.58
+      ],
+      "dock": [
+        3.65,
+        2.58
+      ],
+      "height": 0.66,
+      "heading": 1.5707963267948966,
+      "resource": "bed3"
+    },
+    "Desk_4": {
+      "approach": [
+        2.7,
+        1.77
+      ],
+      "dock": [
+        3.65,
+        1.83
+      ],
+      "height": 0,
+      "heading": 3.141592653589793,
+      "resource": "seat3"
+    },
+    "Chair_4": {
+      "approach": [
+        2.7,
+        1.77
+      ],
+      "dock": [
+        3.65,
+        1.83
+      ],
+      "height": 0,
+      "heading": 3.141592653589793,
+      "resource": "seat3"
+    },
+    "Bottle_4": {
+      "approach": [
+        2.7,
+        1.77
+      ],
+      "dock": [
+        3.65,
+        1.83
+      ],
+      "height": 0,
+      "heading": 3.141592653589793,
+      "resource": "seat3"
+    },
+    "Book_4": {
+      "approach": [
+        2.7,
+        1.77
+      ],
+      "dock": [
+        3.65,
+        1.83
+      ],
+      "height": 0,
+      "heading": 3.141592653589793,
+      "resource": "seat3"
+    },
+    "Phone_4": {
+      "approach": [
+        2.7,
+        1.77
+      ],
+      "dock": [
+        3.65,
+        1.83
+      ],
+      "height": 0,
+      "heading": 3.141592653589793,
+      "resource": "seat3"
+    },
+    "Snack_4": {
+      "approach": [
+        2.7,
+        1.77
+      ],
+      "dock": [
+        3.65,
+        1.83
+      ],
+      "height": 0,
+      "heading": 3.141592653589793,
+      "resource": "seat3"
+    },
+    "Wardrobe_1": {
+      "approach": [
+        -1.43,
+        -2.86
+      ],
+      "dock": [
+        -1.43,
+        -2.86
+      ],
+      "height": 0,
+      "heading": 3.141592653589793,
+      "resource": "Wardrobe-1"
+    },
+    "Wardrobe_2": {
+      "approach": [
+        1.43,
+        -2.86
+      ],
+      "dock": [
+        1.43,
+        -2.86
+      ],
+      "height": 0,
+      "heading": 3.141592653589793,
+      "resource": "Wardrobe1"
+    },
+    "Basin": {
+      "approach": [
+        0,
+        -2.95
+      ],
+      "dock": [
+        0,
+        -2.95
+      ],
+      "height": 0,
+      "heading": 3.141592653589793,
+      "resource": "Basin"
+    },
+    "Door": {
+      "approach": [
+        -4.34,
+        0
+      ],
+      "dock": [
+        -4.34,
+        0
+      ],
+      "height": 0,
+      "heading": -1.5707963267948966,
+      "resource": "Door"
+    }
+  }
+}
